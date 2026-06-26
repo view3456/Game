@@ -1,0 +1,6 @@
+{
+  "name": "Dan Sai Adventure",
+  "description": "A 2D adventure game title screen with customizable controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
